@@ -1,0 +1,100 @@
+.taskbar {
+    position: absolute;
+    height: 48px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+
+    background-color: rgba(243, 243, 243, 0.9); /* Prompt value */
+    backdrop-filter: blur(30px); /* Prompt value */
+    -webkit-backdrop-filter: blur(30px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.taskbar-icons {
+    display: flex;
+    align-items: center;
+    gap: 4px; /* Prompt value */
+    padding: 0;
+    height: 100%;
+}
+
+.taskbar-icon {
+    width: 40px; /* Container width */
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    transition: background-color 0.1s;
+    cursor: default;
+}
+
+.taskbar-icon:hover {
+    background-color: rgba(255, 255, 255, 0.5); /* Hover effect */
+}
+
+.taskbar-icon img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.1s;
+}
+
+.taskbar-icon:active img {
+    transform: scale(0.9);
+}
+
+/* System Tray */
+.system-tray {
+    position: absolute;
+    right: 16px; /* Prompt value */
+    height: 40px; /* Prompt value */
+    display: flex;
+    align-items: center;
+    padding-right: 0;
+    gap: 12px;
+}
+
+.tray-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px;
+    border-radius: 4px;
+    height: 100%;
+}
+
+.tray-icons:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.tray-icon {
+    width: 20px; /* Prompt value */
+    height: 20px;
+}
+
+.clock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    font-size: 12px; /* Prompt value */
+    line-height: 16px;
+    padding: 0 8px;
+    height: 100%;
+    border-radius: 4px;
+    min-width: 68px; /* Prompt value */
+    font-family: "Segoe UI Variable", sans-serif;
+    color: rgba(0, 0, 0, 0.9);
+}
+
+.clock:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
